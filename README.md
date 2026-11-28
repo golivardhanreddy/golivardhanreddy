@@ -1,44 +1,32 @@
-
-<!-- ═══════════════════════════════════════════════════════════
-     VARDHAN REDDY GOLI — GITHUB PROFILE
-     Replace your existing README.md with this entire file.
-═══════════════════════════════════════════════════════════ -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:080B16,50:111D35,100:123C69&text=VARDHAN%20REDDY%20GOLI&fontSize=42&fontColor=EAF6FF&fontAlignY=42&desc=AI%20%2F%20ML%20ENGINEER%20%20%E2%80%A2%20%20SOFTWARE%20DEVELOPER&descSize=14&descAlignY=63&animation=fadeIn&stroke=2B6D9F&strokeWidth=1"/>
+<img src="assets/vardhan-portrait.png" alt="Vardhan Reddy Goli — monochrome halftone portrait" width="230" />
 
-<br/>
+# VARDHAN REDDY GOLI
 
-<a href="https://linkedin.com/in/vardhanreddy3">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:golivardhanreddy@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/golivardhanreddy">
-<img src="https://img.shields.io/badge/GITHUB-161B22?style=flat-square&logo=github&logoColor=white"/>
-</a>
+### AI / ML ENGINEER · SOFTWARE DEVELOPER
 
-<br/><br/>
+<p>
+  <a href="https://linkedin.com/in/vardhanreddy3">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:golivardhanreddy@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/golivardhanreddy">
+    <img src="https://img.shields.io/badge/GITHUB-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+intelligent+applications;Exploring+AI+%26+Machine+Learning;Turning+ideas+into+working+software;Learning.+Building.+Improving." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+intelligent+applications;Exploring+AI+%26+Machine+Learning;Turning+ideas+into+working+software;Learning.+Building.+Improving." alt="Building intelligent applications · Exploring AI and Machine Learning · Turning ideas into working software" />
 
-</div>
-
-<br/>
-
-<div align="center">
-
-`ARTIFICIAL INTELLIGENCE` &nbsp; / &nbsp; `MACHINE LEARNING` &nbsp; / &nbsp; `SOFTWARE ENGINEERING`
+**ARTIFICIAL INTELLIGENCE** &nbsp; / &nbsp; **MACHINE LEARNING** &nbsp; / &nbsp; **SOFTWARE ENGINEERING**
 
 </div>
 
 ---
 
 ## 01 / The Engineer
-
-<img align="right" width="135" src="https://img.shields.io/badge/FOCUS-AI%20%26%20ML-58A6FF?style=for-the-badge&labelColor=0D1117"/>
 
 Hey, I'm **Vardhan Reddy Goli** — a Computer Science graduate specializing in Artificial Intelligence and Machine Learning.
 
@@ -52,66 +40,24 @@ My approach is simple: understand the problem, build a solution, measure the out
 - 🧠 Exploring Generative AI and intelligent applications
 - 🤝 Open to meaningful technical collaborations
 
-<br clear="right"/>
-
 ---
 
 ## 02 / Current Mission
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| `01` — Building | `02` — Exploring |
+|:---|:---|
+| Developing practical AI/ML applications and improving my software development skills through hands-on projects. | Learning more about Generative AI, cloud technologies, and modern application development. |
 
-### `01` — Building
-
-Developing practical AI/ML applications and improving my software development skills through hands-on projects.
-
-</td>
-<td width="50%" valign="top">
-
-### `02` — Exploring
-
-Learning more about Generative AI, cloud technologies, and modern application development.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### `03` — Collaborating
-
-Interested in AI/ML projects, software engineering, and innovative technology solutions.
-
-</td>
-<td width="50%" valign="top">
-
-### `04` — Improving
-
-Focused on writing cleaner code, designing better systems, and continuously expanding my technical knowledge.
-
-</td>
-</tr>
-</table>
+| `03` — Collaborating | `04` — Improving |
+|:---|:---|
+| Interested in AI/ML projects, software engineering, and innovative technology solutions. | Focused on writing cleaner code, designing better systems, and continuously expanding my technical knowledge. |
 
 ---
 
 ## 03 / Selected Engineering Work
 
-<div align="center">
-
-### PROJECT ARCHIVE
-
-*Applied AI · Natural Language Processing · Computer Vision*
-
-</div>
-
 <details open>
-<summary><b>01 — AI Chatbot with NLTK</b> | NLP & Conversational AI</summary>
-
-<br/>
-
-<img src="https://img.shields.io/badge/INTENT_ACCURACY-85%25-58A6FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/RESPONSE_LATENCY-30%25%20IMPROVEMENT-3FB950?style=flat-square"/>
+<summary><strong>01 — AI Chatbot with NLTK</strong> · NLP & Conversational AI</summary>
 
 A rule-based conversational chatbot designed to understand user intent and provide structured responses through a web interface.
 
@@ -121,19 +67,12 @@ A rule-based conversational chatbot designed to understand user intent and provi
 - Integrated the chatbot into a Flask web application.
 - Optimized NLP pipelines to improve response latency by 30%.
 
-**Technology**
-
-`Python` `NLTK` `Flask` `NumPy` `Scikit-learn`
+**Technology:** `Python` `NLTK` `Flask` `NumPy` `Scikit-learn`
 
 </details>
 
 <details open>
-<summary><b>02 — Tomato Plant Leaf Disease Detection</b> | Deep Learning</summary>
-
-<br/>
-
-<img src="https://img.shields.io/badge/DETECTION_ACCURACY-82%25-58A6FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/DOMAIN-AGRICULTURAL_AI-3FB950?style=flat-square"/>
+<summary><strong>02 — Tomato Plant Leaf Disease Detection</strong> · Deep Learning</summary>
 
 A web-based deep learning application designed to identify diseases in tomato plant leaves and support early intervention.
 
@@ -143,16 +82,14 @@ A web-based deep learning application designed to identify diseases in tomato pl
 - Achieved 82% detection accuracy.
 - Focused on practical applications of AI in agriculture.
 
-**Technology**
-
-`Python` `Django` `SQL` `HTML` `CSS` `Deep Learning`
+**Technology:** `Python` `Django` `SQL` `HTML` `CSS` `Deep Learning`
 
 </details>
 
 <div align="center">
 
 <a href="https://github.com/golivardhanreddy?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" />
 </a>
 
 </div>
@@ -163,34 +100,32 @@ A web-based deep learning application designed to identify diseases in tomato pl
 
 <div align="center">
 
-### PROGRAMMING
+**PROGRAMMING**
 
-<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,mysql&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,mysql&theme=dark" alt="Python, Java, C, JavaScript, HTML, CSS and MySQL" />
 
-<br/><br/>
+<br />
 
-### AI / MACHINE LEARNING
+**AI / MACHINE LEARNING**
 
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark" alt="TensorFlow, PyTorch and OpenCV" />
 
-<br/><br/>
+<br />
 
-### FRAMEWORKS & DEVELOPMENT
+**FRAMEWORKS & DEVELOPMENT**
 
-<img src="https://skillicons.dev/icons?i=flask,django,react&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=flask,django,react&theme=dark" alt="Flask, Django and React" />
 
-<br/><br/>
+<br />
 
-### TOOLS & CLOUD
+**TOOLS & CLOUD**
 
-<img src="https://skillicons.dev/icons?i=gcp,docker,git,github&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=gcp,docker,git,github&theme=dark" alt="Google Cloud, Docker, Git and GitHub" />
 
 </div>
 
 <details>
-<summary><b>Explore my technical toolkit</b></summary>
-
-<br/>
+<summary><strong>Explore my technical toolkit</strong></summary>
 
 | Area | Technologies |
 |:---|:---|
@@ -208,12 +143,6 @@ A web-based deep learning application designed to identify diseases in tomato pl
 
 ## 05 / Professional Journey
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/2025-INTERNSHIP-58A6FF?style=for-the-badge&labelColor=0D1117"/>
-
-</div>
-
 ### Analogistic Technologies
 
 **Software Development Intern**  
@@ -222,14 +151,6 @@ Hyderabad · February 2025 – June 2025
 - Contributed to project development involving cloud-based architecture.
 - Worked on a solution focused on data privacy and system efficiency.
 - Gained practical exposure to secure biometric data management.
-
-<br/>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/2025-B.TECH%20GRADUATE-58A6FF?style=for-the-badge&labelColor=0D1117"/>
-
-</div>
 
 ### Nalla Malla Reddy Engineering College
 
@@ -245,10 +166,10 @@ Hyderabad · February 2025 – June 2025
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/MICROSOFT-Prompt%20Engineering-0078D4?style=flat-square&logo=microsoft"/>
-<img src="https://img.shields.io/badge/GOOGLE%20CLOUD-Generative%20AI-4285F4?style=flat-square&logo=googlecloud"/>
-<img src="https://img.shields.io/badge/DATABRICKS-Machine%20Learning-FF3621?style=flat-square&logo=databricks"/>
-<img src="https://img.shields.io/badge/AICTE-AI%20%26%20ML-6C47FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/MICROSOFT-Prompt%20Engineering-0078D4?style=flat-square&logo=microsoft" alt="Microsoft Prompt Engineering" />
+<img src="https://img.shields.io/badge/GOOGLE%20CLOUD-Generative%20AI-4285F4?style=flat-square&logo=googlecloud" alt="Google Cloud Generative AI" />
+<img src="https://img.shields.io/badge/DATABRICKS-Machine%20Learning-FF3621?style=flat-square&logo=databricks" alt="Databricks Machine Learning" />
+<img src="https://img.shields.io/badge/AICTE-AI%20%26%20ML-6C47FF?style=flat-square" alt="AICTE AI and ML" />
 
 </div>
 
@@ -258,13 +179,12 @@ Hyderabad · February 2025 – June 2025
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=golivardhanreddy&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=golivardhanreddy&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
+<img width="49%" src="https://streak-stats.demolab.com/?user=golivardhanreddy&hide_border=true&theme=transparent&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub streak" />
 
-<img width="49%" src="https://streak-stats.demolab.com/?user=golivardhanreddy&hide_border=true&theme=transparent&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF"/>
+<br />
 
-<br/>
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=golivardhanreddy&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9"/>
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=golivardhanreddy&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9" alt="Most used programming languages" />
 
 </div>
 
@@ -274,7 +194,7 @@ Hyderabad · February 2025 – June 2025
 
 <div align="center">
 
-> "Great software begins with curiosity and gets better through iteration."
+> “Great software begins with curiosity and gets better through iteration.”
 
 I believe in continuous learning, meaningful collaboration, and building technology that makes a difference.
 
@@ -284,20 +204,20 @@ I believe in continuous learning, meaningful collaboration, and building technol
 
 <div align="center">
 
-### LET'S CONNECT
+## LET'S CONNECT
 
 **Have an idea, a project, or a technical conversation in mind?**
 
 <a href="https://linkedin.com/in/vardhanreddy3">
-<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
 </a>
 <a href="mailto:golivardhanreddy@gmail.com">
-<img src="https://img.shields.io/badge/GET_IN_TOUCH-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GET_IN_TOUCH-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Get in touch by email" />
 </a>
 
-<br/><br/>
+<br /><br />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=80&color=0:080B16,100:123C69&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=80&color=0:080B16,100:123C69&section=footer" alt="" />
 
 <sub>Designed with purpose. Built with curiosity. Powered by code.</sub>
 
