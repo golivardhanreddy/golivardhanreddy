@@ -1,163 +1,190 @@
 <div align="center">
 
-<img src="assets/vardhan-hero.svg" alt="Vardhan Reddy Goli — AI / ML Engineer and Software Developer" width="100%" />
+<img src="vardhan-hero.svg" alt="Vardhan Reddy Goli — AI / ML Engineer and Software Developer" width="100%" />
 
-<a href="https://linkedin.com/in/vardhanreddy3"><img src="https://img.shields.io/badge/LINKEDIN-701A3D?style=flat-square&logo=linkedin&logoColor=F8F0F3" alt="LinkedIn" /></a>
-<a href="mailto:golivardhanreddy@gmail.com"><img src="https://img.shields.io/badge/EMAIL-701A3D?style=flat-square&logo=gmail&logoColor=F8F0F3" alt="Email" /></a>
-<a href="https://github.com/golivardhanreddy"><img src="https://img.shields.io/badge/GITHUB-451126?style=flat-square&logo=github&logoColor=F8F0F3" alt="GitHub" /></a>
-
-*Curiosity in. Ideas out. Impact through engineering.*
+<p>
+  <a href="https://linkedin.com/in/vardhanreddy3">
+    <img src="https://img.shields.io/badge/LINKEDIN-701A3D?style=flat-square&logo=linkedin&logoColor=F8F0F3" alt="LinkedIn" />
+  </a>
+  <a href="mailto:golivardhanreddy@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-701A3D?style=flat-square&logo=gmail&logoColor=F8F0F3" alt="Email" />
+  </a>
+  <a href="https://github.com/golivardhanreddy">
+    <img src="https://img.shields.io/badge/GITHUB-451126?style=flat-square&logo=github&logoColor=F8F0F3" alt="GitHub" />
+  </a>
+</p>
 
 </div>
 
----
+<hr>
 
-## 00 / The person behind the commits
+## 01 / The Engineer
 
 <table>
 <tr>
-<td width="30%" align="center" valign="middle">
-<img src="assets/vardhan-portrait.png" alt="Vardhan Reddy Goli — monochrome halftone portrait" width="100%" />
-<sub>THE HUMAN BEHIND THE CODE</sub>
+<td width="240" align="center" valign="top">
+  <img src="vardhan-portrait.png" alt="Vardhan Reddy Goli — monochrome halftone portrait" width="220" />
 </td>
 <td valign="top">
 
-I'm **Vardhan Reddy Goli**, a Computer Science graduate specializing in **Artificial Intelligence and Machine Learning**.
+<p>Hey, I'm <b>Vardhan Reddy Goli</b> — a Computer Science graduate specializing in Artificial Intelligence and Machine Learning.</p>
 
-I enjoy the space where intelligent systems meet useful software: understanding a real problem, breaking it down, and building something people can use.
+<p>I enjoy building practical applications that combine intelligent systems, software engineering, and problem-solving.</p>
 
-- **Based in:** Hyderabad, India
-- **Education:** B.Tech, Artificial Intelligence & Machine Learning
-- **Interests:** AI/ML, Generative AI, software engineering
-- **Approach:** Learn continuously. Build thoughtfully. Improve relentlessly.
-- **Collaboration:** Open to meaningful technical collaborations
+<p>My approach is simple: understand the problem, build a solution, measure the outcome, and keep improving.</p>
+
+<ul>
+<li>🎓 B.Tech in Artificial Intelligence &amp; Machine Learning</li>
+<li>📍 Hyderabad, India</li>
+<li>💻 Interested in AI/ML and software engineering</li>
+<li>🧠 Exploring Generative AI and intelligent applications</li>
+<li>🤝 Open to meaningful technical collaborations</li>
+</ul>
 
 </td>
 </tr>
 </table>
 
----
+<hr>
 
-## 01 / What keeps me building
+## 02 / Current Mission
 
-| BUILD | EXPLORE |
-|:---:|:---:|
-| Practical AI/ML applications and stronger software development skills. | Generative AI, cloud technologies, and modern application development. |
+| `01` — Building | `02` — Exploring |
+|:---|:---|
+| Developing practical AI/ML applications and improving my software development skills through hands-on projects. | Learning more about Generative AI, cloud technologies, and modern application development. |
 
-| COLLABORATE | REFINE |
-|:---:|:---:|
-| AI/ML projects, software engineering, and useful technology solutions. | Cleaner code, better systems, and a deeper technical foundation. |
+| `03` — Collaborating | `04` — Improving |
+|:---|:---|
+| Interested in AI/ML projects, software engineering, and innovative technology solutions. | Focused on writing cleaner code, designing better systems, and continuously expanding my technical knowledge. |
 
----
+<hr>
 
-## 02 / Projects with a purpose
+## 03 / Selected Engineering Work
 
 <details open>
-<summary><strong>01 — AI Chatbot with NLTK</strong> · <code>NLP / CONVERSATIONAL AI</code></summary>
+<summary><strong>01 — AI Chatbot with NLTK</strong> · NLP & Conversational AI</summary>
 
 A rule-based conversational chatbot designed to understand user intent and provide structured responses through a web interface.
 
-**Inside the build**
-- Text preprocessing, tokenization, and lemmatization.
-- 85% accuracy in intent recognition.
-- Flask integration for the web interface.
-- NLP pipeline optimization that improved response latency by 30%.
+**Highlights**
+- Implemented text preprocessing, tokenization, and lemmatization.
+- Achieved 85% accuracy in intent recognition.
+- Integrated the chatbot into a Flask web application.
+- Optimized NLP pipelines to improve response latency by 30%.
 
-**Stack:** `Python` `NLTK` `Flask` `NumPy` `Scikit-learn`
+**Technology:** `Python` `NLTK` `Flask` `NumPy` `Scikit-learn`
 
 </details>
 
 <details open>
-<summary><strong>02 — Tomato Plant Leaf Disease Detection</strong> · <code>DEEP LEARNING / COMPUTER VISION</code></summary>
+<summary><strong>02 — Tomato Plant Leaf Disease Detection</strong> · Deep Learning</summary>
 
 A web-based deep learning application designed to identify diseases in tomato plant leaves and support early intervention.
 
-**Inside the build**
-- Web application for tomato leaf disease detection.
-- Deep learning techniques for image-based classification.
-- 82% detection accuracy.
-- An applied AI use case focused on agriculture.
+**Highlights**
+- Developed a web application for tomato leaf disease detection.
+- Used deep learning techniques for image-based classification.
+- Achieved 82% detection accuracy.
+- Focused on practical applications of AI in agriculture.
 
-**Stack:** `Python` `Django` `SQL` `HTML` `CSS` `Deep Learning`
+**Technology:** `Python` `Django` `SQL` `HTML` `CSS` `Deep Learning`
 
 </details>
 
 <div align="center">
-<a href="https://github.com/golivardhanreddy?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-701A3D?style=for-the-badge&logo=github&logoColor=F8F0F3" alt="Explore repositories" /></a>
+
+<a href="https://github.com/golivardhanreddy?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-701A3D?style=for-the-badge&logo=github&logoColor=F8F0F3" alt="Explore my repositories" />
+</a>
+
 </div>
 
----
+<hr>
 
-## 03 / My toolkit
+## 04 / Technical Arsenal
 
 <div align="center">
 
-**LANGUAGES**  
+**PROGRAMMING**
+
 <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,mysql&theme=dark" alt="Python, Java, C, JavaScript, HTML, CSS and MySQL" />
 
-**AI / MACHINE LEARNING**  
+<br />
+
+**AI / MACHINE LEARNING**
+
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark" alt="TensorFlow, PyTorch and OpenCV" />
 
-**FRAMEWORKS & DEVELOPMENT**  
+<br />
+
+**FRAMEWORKS & DEVELOPMENT**
+
 <img src="https://skillicons.dev/icons?i=flask,django,react&theme=dark" alt="Flask, Django and React" />
 
-**TOOLS & CLOUD**  
+<br />
+
+**TOOLS & CLOUD**
+
 <img src="https://skillicons.dev/icons?i=gcp,docker,git,github&theme=dark" alt="Google Cloud, Docker, Git and GitHub" />
 
 </div>
 
 <details>
-<summary><strong>Full toolkit, in text</strong></summary>
+<summary><strong>Explore my technical toolkit</strong></summary>
 
-| Focus | Technologies |
+| Area | Technologies |
 |:---|:---|
-| Programming | Python, Java, C, SQL, JavaScript |
+| Languages | Python, Java, C, SQL, JavaScript |
 | Web | HTML, CSS, React.js |
 | Backend | Flask |
 | AI / ML | TensorFlow, Scikit-learn, NumPy, Pandas, OpenCV |
 | Cloud | Google Cloud |
 | Tools | Docker, Git, GitHub |
-| Strengths | Problem-solving, analytical thinking, collaboration |
+| Core strengths | Problem-solving, analytical thinking, collaboration |
 
 </details>
 
----
+<hr>
 
-## 04 / Experience & education
+## 05 / Professional Journey
 
 ### Analogistic Technologies
-**Software Development Intern** · Hyderabad  
-*February 2025 – June 2025*
+
+**Software Development Intern**  
+Hyderabad · February 2025 – June 2025
 
 - Contributed to project development involving cloud-based architecture.
 - Worked on a solution focused on data privacy and system efficiency.
 - Gained practical exposure to secure biometric data management.
 
 ### Nalla Malla Reddy Engineering College
+
 **B.Tech — Artificial Intelligence & Machine Learning**
 
-- **CGPA:** 8.4 / 10
+- CGPA: 8.4 / 10
 - Received an Academic Achievement Award.
 - Studied Artificial Intelligence, Machine Learning, and Data Science.
 
----
+<hr>
 
-## 05 / Learning milestones
+## 06 / Credentials
 
 <div align="center">
+
 <img src="https://img.shields.io/badge/MICROSOFT-Prompt%20Engineering-701A3D?style=flat-square&logo=microsoft&logoColor=F8F0F3&labelColor=451126" alt="Microsoft Prompt Engineering" />
 <img src="https://img.shields.io/badge/GOOGLE%20CLOUD-Generative%20AI-701A3D?style=flat-square&logo=googlecloud&logoColor=F8F0F3&labelColor=451126" alt="Google Cloud Generative AI" />
 <img src="https://img.shields.io/badge/DATABRICKS-Machine%20Learning-701A3D?style=flat-square&logo=databricks&logoColor=F8F0F3&labelColor=451126" alt="Databricks Machine Learning" />
 <img src="https://img.shields.io/badge/AICTE-AI%20%26%20ML-701A3D?style=flat-square&labelColor=451126" alt="AICTE AI and ML" />
+
 </div>
 
----
+<hr>
 
-## 06 / The GitHub lab
+## 07 / GitHub Activity
 
 <div align="center">
 
-<sub>LIVE ACTIVITY FROM MY GITHUB ACCOUNT</sub>
+**Contribution heatmap** · live data from my GitHub account
 
 <img src="https://ghchart.rshah.org/701A3D/golivardhanreddy" alt="GitHub contribution heatmap for golivardhanreddy" width="100%" />
 
@@ -172,30 +199,35 @@ A web-based deep learning application designed to identify diseases in tomato pl
 
 </div>
 
----
+<hr>
 
-## 07 / Beyond the terminal
+## 08 / Beyond the Code
 
 <div align="center">
 
 > “Great software begins with curiosity and gets better through iteration.”
 
-I believe good engineering is equal parts curiosity, patience, and the willingness to keep improving.
+I believe in continuous learning, meaningful collaboration, and building technology that makes a difference.
 
 </div>
 
----
+<hr>
 
 <div align="center">
 
-## HAVE SOMETHING INTERESTING TO BUILD?
+## LET'S CONNECT
 
-**Let's exchange ideas, solve problems, and make useful things.**
+**Have an idea, a project, or a technical conversation in mind?**
 
-<a href="https://linkedin.com/in/vardhanreddy3"><img src="https://img.shields.io/badge/LET'S_CONNECT-701A3D?style=for-the-badge&logo=linkedin&logoColor=F8F0F3" alt="Connect on LinkedIn" /></a>
-<a href="mailto:golivardhanreddy@gmail.com"><img src="https://img.shields.io/badge/SEND_AN_EMAIL-451126?style=for-the-badge&logo=gmail&logoColor=F8F0F3" alt="Send an email" /></a>
+<a href="https://linkedin.com/in/vardhanreddy3">
+  <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-701A3D?style=for-the-badge&logo=linkedin&logoColor=F8F0F3" alt="Connect on LinkedIn" />
+</a>
+<a href="mailto:golivardhanreddy@gmail.com">
+  <img src="https://img.shields.io/badge/GET_IN_TOUCH-451126?style=for-the-badge&logo=gmail&logoColor=F8F0F3" alt="Get in touch by email" />
+</a>
 
 <br /><br />
-<img src="assets/vardhan-footer.svg" alt="Designed with purpose. Built with curiosity. Powered by code." width="100%" />
+
+<img src="vardhan-footer.svg" alt="Designed with purpose. Built with curiosity. Powered by code." width="100%" />
 
 </div>
