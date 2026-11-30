@@ -1,0 +1,90 @@
+github_username: "golivardhanreddy"
+display_name: "Vardhan Reddy Goli"
+headline: "🚀 Building Intelligent Applications"
+tagline: "AI / ML Engineer • Software Developer • Generative AI Explorer"
+
+# ---- NEW: colour theme (used by all SVG generators) ----
+theme:
+  background: "#0b0720"     # deep indigo instead of flat black
+  surface: "#1a1238"        # cards / bento tiles
+  text: "#f5f3ff"           # soft lavender-white instead of pure white
+  muted: "#a5a1c9"
+  accent_1: "#22d3ee"       # cyan
+  accent_2: "#a855f7"       # violet
+  accent_3: "#f472b6"       # pink
+  accent_4: "#fbbf24"       # amber (highlights, milestones)
+  gradient: ["#22d3ee", "#a855f7", "#f472b6"]   # radar fill, bars, headings
+
+typing_lines:
+  - "AI / ML Engineer | Software Developer"
+  - "Deep Learning & NLP"
+  - "Exploring Generative AI"
+  - "Turning Ideas Into Working Software"
+
+bio: |
+  I'm a **Computer Science graduate** specializing in **Artificial Intelligence & Machine Learning**. I enjoy building practical applications that combine intelligent systems, software engineering, and problem-solving.
+
+  * 🎓 **Education:** B.Tech in AI & ML, Nalla Malla Reddy Engineering College (CGPA 8.4)
+  * 🧠 **AI Focus:** NLP, deep learning, and Generative AI applications
+  * 💼 **Experience:** Software Development Intern at Analogistic Technologies (Feb–Jun 2025)
+  * 🤝 **Collaboration:** Open to meaningful AI/ML and software engineering projects
+
+links:
+  linkedin: "https://linkedin.com/in/vardhanreddy3"
+  x: ""
+  email: "golivardhanreddy@gmail.com"
+  portfolio: ""
+
+# Adjust these to what you honestly feel fits
+skills:
+  - { name: "Python",            level: 88, category: "Languages" }
+  - { name: "Machine Learning",  level: 80, category: "AI / ML" }
+  - { name: "Deep Learning",     level: 75, category: "AI / ML" }
+  - { name: "NLP (NLTK)",        level: 78, category: "AI / ML" }
+  - { name: "Flask / Django",    level: 76, category: "Backend" }
+  - { name: "React",             level: 65, category: "Web" }
+  - { name: "Google Cloud",      level: 60, category: "Cloud" }
+  - { name: "Git & Docker",      level: 72, category: "DevOps" }
+
+tech_stack:
+  - category: "Programming"
+    icons: "python,java,c,js,html,css,mysql"
+  - category: "AI / Machine Learning"
+    icons: "tensorflow,pytorch,opencv"
+  - category: "Frameworks"
+    icons: "flask,django,react"
+  - category: "Tools & Cloud"
+    icons: "gcp,docker,git,github"
+
+human_side:
+  - title: "💡 Philosophy"
+    desc: "Great software begins with curiosity and gets better through iteration."
+  - title: "🌱 Always Learning"
+    desc: "Exploring Generative AI, cloud technologies, and modern app development."
+
+bento:
+  production_focus:
+    - title: "🧠 Applied AI/ML"
+      desc: "NLP chatbots and deep-learning image classification"
+    - title: "🌐 Web Integration"
+      desc: "Flask & Django apps that put models in users' hands"
+    - title: "☁️ Cloud Exposure"
+      desc: "Cloud-based architecture and secure data handling"
+  milestones:
+    - badge: "🏆 Academic Achievement Award"
+      desc: "B.Tech AI & ML, CGPA 8.4 / 10"
+    - badge: "🤖 85% Intent Accuracy"
+      desc: "NLTK chatbot, with 30% lower response latency"
+    - badge: "🍅 82% Detection Accuracy"
+      desc: "Tomato leaf disease detection with deep learning"
+
+footer_text: "Designed with purpose. Built with curiosity. Powered by code."
+
+portrait:
+  source_image: "assets/source-photo.jpg"
+  grid_spacing_px: 8
+  canvas_size_px: 1000
+  color_palette: "duotone"        # was "original"
+  duotone_light: "#f472b6"        # highlights glow pink
+  duotone_dark: "#0b0720"         # shadows fall to deep indigo
+  reveal_style: "diagonal"
